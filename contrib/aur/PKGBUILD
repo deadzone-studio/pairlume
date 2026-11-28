@@ -1,6 +1,6 @@
 # Maintainer: M4rtwy <202405529+M4rtwy@users.noreply.github.com>
 pkgname=pairlume
-pkgver=0.0.2
+pkgver=0.1.0
 pkgrel=1
 pkgdesc="Your Android phone and your Hyprland desktop as one: texts, calls, notifications"
 arch=('x86_64')

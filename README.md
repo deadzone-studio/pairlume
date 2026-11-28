@@ -4,8 +4,8 @@ Your Android phone and your Hyprland desktop as one: texts, calls, notifications
 
 ![Pairing: shake the phone, scan a code, compare six digits, connected](docs/img/pairing.png)
 
-> **Early days.** Pairing, texts, calls and notifications work between a computer and an Android phone, and are being
-> tried on real phones. Nothing here is ready for daily use yet.
+> **0.1, the first release.** Pairing, texts, calls and notifications work between a computer and an Android phone.
+> It is young: tell us what breaks.
 
 ## Where it is
 
@@ -16,7 +16,7 @@ Your Android phone and your Hyprland desktop as one: texts, calls, notifications
 | 2 | Texts: window, panel, chat bubbles | works |
 | 3 | Calls: who calls, answer, decline, call back (the voice stays on the phone) | works with the pretend phone, being tried on real ones |
 | 4 | Notifications in three styles, colors from the wallpaper, glass, animations | works |
-| **0.1** | **first release** | |
+| **0.1** | **first release** | **out** |
 | later | Files, clipboard, wireless screen, plugins and themes, remote control, camera | planned |
 
 ## How pairing stays safe
@@ -60,9 +60,9 @@ session. Without a desktop, or with `--text`, it asks the same in the terminal. 
 ```
 
 On Arch, `contrib/aur/PKGBUILD` builds a package (`makepkg -si` in that folder) that puts everything in `/usr`; it says
-after installing which user services to turn on. It will be in the AUR from 0.1.
+after installing which user services to turn on. It will be in the AUR soon.
 
-The phone app is also on its own as `Pairlume-….apk` (Android 10 or newer). Releases are early previews until 0.1.
+The phone app is also on its own as `Pairlume-….apk` (Android 10 or newer).
 `contrib/bundle.sh` makes the release files from a build.
 
 The phone app is signed with this key (SHA-256 of the certificate):
