@@ -1,0 +1,25 @@
+pkgbase = pairlume
+	pkgdesc = Your Android phone and your Hyprland desktop as one: texts, calls, notifications
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/deadzone-studio/pairlume
+	install = pairlume.install
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = cargo
+	makedepends = cmake
+	makedepends = clang
+	depends = dbus
+	depends = systemd-libs
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = layer-shell-qt
+	depends = gcc-libs
+	depends = glibc
+	optdepends = wl-clipboard: copy codes from notifications in the system look
+	optdepends = android-tools: put the app on a phone over a cable
+	options = !lto
+	source = pairlume-0.1.0.tar.gz::https://github.com/deadzone-studio/pairlume/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = c57480f75c9053d282e9b190377ea2d681643bc470b73ef8887f56c38954b14b
+
+pkgname = pairlume

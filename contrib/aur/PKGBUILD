@@ -13,7 +13,7 @@ optdepends=('wl-clipboard: copy codes from notifications in the system look'
 options=('!lto')  # ring does not link with makepkg's LTO
 install=pairlume.install
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('c57480f75c9053d282e9b190377ea2d681643bc470b73ef8887f56c38954b14b')
 
 prepare() {
   cd "$pkgname-$pkgver"
